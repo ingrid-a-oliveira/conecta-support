@@ -1,0 +1,2093 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "7fdba5b4-432c-4388-aeb8-8f48b7132667",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": -680,
+      "y": 600
+    },
+    "ActionMetadata": {
+      "opção 01 - matrícula": {
+        "position": {
+          "x": 2240,
+          "y": -1300
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "opção 02 - matrícula": {
+        "position": {
+          "x": 2240,
+          "y": -1040
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "opção 03 - matrícula": {
+        "position": {
+          "x": 2240,
+          "y": -780
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Loop Menu Principal-copy-2": {
+        "position": {
+          "x": 1680,
+          "y": -520
+        },
+        "isFriendlyName": true
+      },
+      "Mensagem de encerramento - erro looping--copy-2": {
+        "position": {
+          "x": 1680,
+          "y": -260
+        },
+        "isFriendlyName": true
+      },
+      "e3a5c4f4-eb95-49c3-9511-7ef68aca1e3c": {
+        "position": {
+          "x": 0,
+          "y": 520
+        }
+      },
+      "Atributo Padrão": {
+        "position": {
+          "x": 280,
+          "y": 520
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Mensagem de boas vindas": {
+        "position": {
+          "x": 560,
+          "y": 520
+        },
+        "isFriendlyName": true
+      },
+      "Gravar nome": {
+        "position": {
+          "x": 1120,
+          "y": 520
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "Attributes": {
+            "nome": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "nome"
+        ]
+      },
+      "Agradecimento - Nome": {
+        "position": {
+          "x": 1400,
+          "y": 520
+        },
+        "isFriendlyName": true
+      },
+      "7fdba5b4-432c-4388-aeb8-8f48b7132667": {
+        "position": {
+          "x": -560,
+          "y": 520
+        }
+      },
+      "Nome do Cliente": {
+        "position": {
+          "x": 840,
+          "y": 520
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "TestBotAlias",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "NomeCliente-ConectaSupport"
+            }
+          },
+          "LexTimeoutSeconds": {
+            "Text": {
+              "unit": 60
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "NomeCliente-ConectaSupport",
+        "lexV2BotAliasName": "TestBotAlias",
+        "conditionMetadata": [
+          {
+            "id": "5d6c3df3-4d80-454e-8915-99f5a04b5be7",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "NomeCliente"
+          }
+        ]
+      },
+      "Gravar nome Padrão": {
+        "position": {
+          "x": 1120,
+          "y": 780
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Agradecimento - Nome-copy-1": {
+        "position": {
+          "x": 1400,
+          "y": 780
+        },
+        "isFriendlyName": true
+      },
+      "Mensagem de encerramento - erro looping-copy-1": {
+        "position": {
+          "x": 1960,
+          "y": 1300
+        },
+        "isFriendlyName": true
+      },
+      "Mensagem de encerramento - erro looping--copy-1": {
+        "position": {
+          "x": 2800,
+          "y": 1040
+        },
+        "isFriendlyName": true
+      },
+      "Loop Menu Principal": {
+        "position": {
+          "x": 1400,
+          "y": 1040
+        },
+        "isFriendlyName": true
+      },
+      "Mensagem de encerramento - erro looping-copy-3": {
+        "position": {
+          "x": 1960,
+          "y": -520
+        },
+        "isFriendlyName": true
+      },
+      "c78fa943-88d9-4f84-8c09-7d08b1d49b7c": {
+        "position": {
+          "x": 3080,
+          "y": 1040
+        }
+      },
+      "Mensagem de encerramento - erro looping": {
+        "position": {
+          "x": 1672,
+          "y": 1536
+        },
+        "isFriendlyName": true
+      },
+      "c9d56bd4-16a6-4be6-bd85-44437b675696": {
+        "position": {
+          "x": 4526.4,
+          "y": 0
+        }
+      },
+      "6badf2eb-5bdf-4c1f-abfc-5bfec2bff230": {
+        "position": {
+          "x": 2520,
+          "y": -1040
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "MatriculaFila"
+          }
+        },
+        "queue": {
+          "text": "MatriculaFila"
+        }
+      },
+      "Matrícula": {
+        "position": {
+          "x": 2240,
+          "y": -260
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "TestBotAlias",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "opcoesmenu-connectasupport"
+            }
+          },
+          "LexTimeoutSeconds": {
+            "Text": {
+              "unit": 60
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "opcoesmenu-connectasupport",
+        "lexV2BotAliasName": "TestBotAlias",
+        "conditionMetadata": [
+          {
+            "id": "454e9dc1-66d7-4d30-86dd-c4474969da4b",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "opcao1"
+          },
+          {
+            "id": "1113aebe-fff5-4bbf-991f-2359d58dc0ff",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "opcao2"
+          },
+          {
+            "id": "ceb5cfc4-aa5c-4dea-bab7-0a1f5b175d2c",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "opcao3"
+          },
+          {
+            "id": "8473f041-b4cf-4fae-956b-634f325b678d",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "sair"
+          },
+          {
+            "id": "2596c4d8-20ef-484a-94dd-ab05462642e8",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "voltarmenu"
+          }
+        ]
+      },
+      "Financeiro": {
+        "position": {
+          "x": 2240,
+          "y": 780
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "TestBotAlias",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "opcoesmenu-connectasupport"
+            }
+          },
+          "LexTimeoutSeconds": {
+            "Text": {
+              "unit": 60
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "opcoesmenu-connectasupport",
+        "lexV2BotAliasName": "TestBotAlias",
+        "conditionMetadata": [
+          {
+            "id": "83134ca6-a733-473c-9b53-802581a7ad36",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "opcao1"
+          },
+          {
+            "id": "fdd04066-44f4-45ee-8ad9-eaa2d5907432",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "opcao2"
+          },
+          {
+            "id": "d5331f79-a074-4917-a9e4-62c4098b203b",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "sair"
+          },
+          {
+            "id": "8f8b5a90-9322-401c-a60e-3d3726155570",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "voltarmenu"
+          }
+        ]
+      },
+      "Loop Menu Principal-copy-1": {
+        "position": {
+          "x": 2520,
+          "y": 1300
+        },
+        "isFriendlyName": true
+      },
+      "Mensagem de encerramento - erro looping-copy-2": {
+        "position": {
+          "x": 2847.2,
+          "y": 1418.4
+        },
+        "isFriendlyName": true
+      },
+      "Mensagem de encerramento - erro looping--copy-4": {
+        "position": {
+          "x": 3158.4,
+          "y": -484
+        },
+        "isFriendlyName": true
+      },
+      "opção 01 - cursos e treinamentos": {
+        "position": {
+          "x": 2624,
+          "y": 37.6
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "2a3c211f-f2a9-4c97-b829-91d55b681269": {
+        "position": {
+          "x": 3080,
+          "y": -260
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "CursosFila"
+          }
+        },
+        "queue": {
+          "text": "CursosFila"
+        }
+      },
+      "opção 02 - cursos e treinamentos": {
+        "position": {
+          "x": 2622.4,
+          "y": 232.8
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Loop Menu Principal-copy-2-copy-1": {
+        "position": {
+          "x": 2520,
+          "y": -260
+        },
+        "isFriendlyName": true
+      },
+      "Cursos e Treinamento": {
+        "position": {
+          "x": 2240,
+          "y": 260
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "TestBotAlias",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "opcoesmenu-connectasupport"
+            }
+          },
+          "LexTimeoutSeconds": {
+            "Text": {
+              "unit": 60
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "opcoesmenu-connectasupport",
+        "lexV2BotAliasName": "TestBotAlias",
+        "conditionMetadata": [
+          {
+            "id": "4b059b5c-5ff4-4144-b81b-f4bd98b1f3bd",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "opcao1"
+          },
+          {
+            "id": "9549ec3f-ce17-43a6-b608-a4736f8832a2",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "opcao2"
+          },
+          {
+            "id": "a9f5d4a1-2994-498e-9d3f-77236f5ed15e",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "sair"
+          },
+          {
+            "id": "3fd1b647-b0fb-4f2b-ba3d-89f7ed29075f",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "voltarmenu"
+          }
+        ]
+      },
+      "Mensagem de encerramento - erro looping--copy-3": {
+        "position": {
+          "x": 2574.4,
+          "y": -478.4
+        },
+        "isFriendlyName": true
+      },
+      "5130a6ae-93f0-4413-b97d-9e6e51cc256a": {
+        "position": {
+          "x": -280,
+          "y": 520
+        },
+        "parameters": {
+          "HoursOfOperationId": {
+            "displayName": "Basic Hours"
+          }
+        },
+        "Hours": {
+          "id": "__ARN_HORARIO__",
+          "text": "Basic Hours"
+        }
+      },
+      "Out of hours": {
+        "position": {
+          "x": 282.4,
+          "y": 1040
+        },
+        "isFriendlyName": true
+      },
+      "4f9926ec-4a73-4f19-9e6f-d894a73b49c4": {
+        "position": {
+          "x": 4848,
+          "y": 598.4
+        }
+      },
+      "ed098541-f56b-4d76-9db0-76335b68d3f8": {
+        "position": {
+          "x": 3916.8,
+          "y": 262.4
+        }
+      },
+      "opção 06": {
+        "position": {
+          "x": 1952,
+          "y": 1020.8
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "opção 03": {
+        "position": {
+          "x": 1976,
+          "y": 566.4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Menu principal": {
+        "position": {
+          "x": 1680,
+          "y": 520
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LexV2Bot": {
+            "AliasArn": {
+              "displayName": "TestBotAlias",
+              "useLexBotDropdown": true,
+              "lexV2BotName": "opcoesmenu-connectasupport"
+            }
+          },
+          "LexTimeoutSeconds": {
+            "Text": {
+              "unit": 60
+            }
+          }
+        },
+        "useLexBotDropdown": true,
+        "lexV2BotName": "opcoesmenu-connectasupport",
+        "lexV2BotAliasName": "TestBotAlias",
+        "conditionMetadata": [
+          {
+            "id": "d49333a3-5a13-4cfa-959c-97d608d36328",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "opcao1"
+          },
+          {
+            "id": "1383d8db-ca76-4567-863a-4bf1eafa350d",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "opcao2"
+          },
+          {
+            "id": "8acabf0b-4afa-401f-a823-32f6489464d5",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "opcao3"
+          },
+          {
+            "id": "06046f08-5de3-44ee-bfaf-f500763a6c72",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "opcao4"
+          },
+          {
+            "id": "ff099b80-1469-4104-9206-6a1820a08428",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "opcao5"
+          },
+          {
+            "id": "dddcf7f4-98ef-4be0-8f60-845d18662e7a",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "opcao6"
+          },
+          {
+            "id": "71e7a437-f5da-4d2e-acab-283291d228a7",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "sair"
+          }
+        ]
+      },
+      "0a331ad3-76a0-4c9e-a78b-2cf1f8351c37": {
+        "position": {
+          "x": 3360,
+          "y": 260
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "SuporteGeral"
+          }
+        },
+        "queue": {
+          "text": "SuporteGeral"
+        }
+      },
+      "opção 05": {
+        "position": {
+          "x": 1980,
+          "y": 751.2
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "opção 01 - financeiro": {
+        "position": {
+          "x": 3360,
+          "y": 780
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "opção 02 - financeiro": {
+        "position": {
+          "x": 3360,
+          "y": 1040
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88": {
+        "position": {
+          "x": 4441.6,
+          "y": 1210.4
+        }
+      },
+      "238106e7-2655-4913-9d9c-6bc1f7a724d3": {
+        "position": {
+          "x": 2800,
+          "y": -1040
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "MatriculaFila"
+          }
+        },
+        "queue": {
+          "text": "MatriculaFila",
+          "id": "__ARN_MATRICULA__"
+        }
+      },
+      "c8d0cf50-0e85-435d-baba-809daed3fd4d": {
+        "position": {
+          "x": 3360,
+          "y": -260
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "CursosFila"
+          }
+        },
+        "queue": {
+          "text": "CursosFila",
+          "id": "__ARN_CURSOS__"
+        }
+      },
+      "fb0a773c-fca6-4f40-b01e-3964113b9c41": {
+        "position": {
+          "x": 4153.6,
+          "y": 59.2
+        }
+      },
+      "33d8855e-0fdc-4640-a367-655d8523e462": {
+        "position": {
+          "x": 3640,
+          "y": 260
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "CursosFila"
+          }
+        },
+        "queue": {
+          "text": "CursosFila",
+          "id": "__ARN_CURSOS__"
+        }
+      },
+      "35fb23ff-30e2-4278-9994-9879505bfeb8": {
+        "position": {
+          "x": 3640,
+          "y": 780
+        },
+        "parameters": {
+          "QueueId": {
+            "displayName": "FinanceiroFila"
+          }
+        },
+        "queue": {
+          "text": "FinanceiroFila"
+        }
+      },
+      "7ee312db-bc22-428b-a221-8837ab915ce2": {
+        "position": {
+          "x": 3926.4,
+          "y": -608
+        }
+      }
+    },
+    "Annotations": [
+      {
+        "type": "default",
+        "id": "49944940-6bd6-4f92-9b47-c1d278050687",
+        "content": "Definição de idioma",
+        "actionId": "Atributo Padrão",
+        "isFolded": true,
+        "position": {
+          "x": 362.5,
+          "y": 858
+        },
+        "size": {
+          "height": 295,
+          "width": 300
+        }
+      },
+      {
+        "type": "default",
+        "id": "628b44e9-4fad-47c0-9a0a-5ab8c37db8a9",
+        "content": "Salvar log do fluxo",
+        "actionId": "7fdba5b4-432c-4388-aeb8-8f48b7132667",
+        "isFolded": true,
+        "position": {
+          "x": -687.5,
+          "y": 814
+        },
+        "size": {
+          "height": 295,
+          "width": 300
+        }
+      },
+      {
+        "type": "default",
+        "id": "f8f4309c-b4fb-4fa9-a000-69a4d849904d",
+        "content": "Serve para enviar mensagem para o usuário",
+        "actionId": "Mensagem de boas vindas",
+        "isFolded": true,
+        "position": {
+          "x": 712.5,
+          "y": 858
+        },
+        "size": {
+          "height": 295,
+          "width": 300
+        }
+      },
+      {
+        "type": "default",
+        "id": "84fe9ee2-1e13-43a5-a03b-181d11f87045",
+        "content": "Recebe um input do usuário",
+        "actionId": "Nome do Cliente",
+        "isFolded": true,
+        "position": {
+          "x": 1062.5,
+          "y": 946
+        },
+        "size": {
+          "height": 295,
+          "width": 300
+        }
+      }
+    ],
+    "name": "flow-init-conecta-support",
+    "description": "",
+    "type": "contactFlow",
+    "status": "PUBLISHED",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "Attributes": {
+          "assunto": "realização da matrícula"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "opção 01 - matrícula",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "6badf2eb-5bdf-4c1f-abfc-5bfec2bff230",
+        "Errors": [
+          {
+            "NextAction": "6badf2eb-5bdf-4c1f-abfc-5bfec2bff230",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "assunto": "andamento da matrícula"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "opção 02 - matrícula",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "6badf2eb-5bdf-4c1f-abfc-5bfec2bff230",
+        "Errors": [
+          {
+            "NextAction": "6badf2eb-5bdf-4c1f-abfc-5bfec2bff230",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "assunto": "cancelamento da matrícula"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "opção 03 - matrícula",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "6badf2eb-5bdf-4c1f-abfc-5bfec2bff230",
+        "Errors": [
+          {
+            "NextAction": "6badf2eb-5bdf-4c1f-abfc-5bfec2bff230",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "2"
+      },
+      "Identifier": "Loop Menu Principal-copy-2",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "Mensagem de encerramento - erro looping-copy-3",
+        "Conditions": [
+          {
+            "NextAction": "Mensagem de encerramento - erro looping--copy-2",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "Mensagem de encerramento - erro looping-copy-3",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Mensagem de encerramento - erro looping-copy-3",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não reconhecemos uma opção válida, vamos tentar novamente."
+      },
+      "Identifier": "Mensagem de encerramento - erro looping--copy-2",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Matrícula",
+        "Errors": [
+          {
+            "NextAction": "Matrícula",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ChatBehavior": {
+          "ChatAnalyticsBehavior": {
+            "Enabled": "True",
+            "AnalyticsLanguage": "pt-BR",
+            "AnalyticsModes": [
+              "ContactLens"
+            ],
+            "ConversationalAnalyticsRedactionConfiguration": {
+              "Enabled": "False"
+            },
+            "InFlightChatRedactionConfiguration": {
+              "Enabled": "False"
+            },
+            "SentimentConfiguration": {
+              "Enabled": "True"
+            }
+          }
+        }
+      },
+      "Identifier": "e3a5c4f4-eb95-49c3-9511-7ef68aca1e3c",
+      "Type": "UpdateContactRecordingAndAnalyticsBehavior",
+      "Transitions": {
+        "NextAction": "Atributo Padrão",
+        "Errors": [
+          {
+            "NextAction": "Atributo Padrão",
+            "ErrorType": "NoMatchingError"
+          },
+          {
+            "NextAction": "Atributo Padrão",
+            "ErrorType": "ChannelMismatch"
+          },
+          {
+            "NextAction": "Atributo Padrão",
+            "ErrorType": "InFlightRedactionConfigurationFailed"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "TargetContact": "Current",
+        "LanguageCode": "pt-BR"
+      },
+      "Identifier": "Atributo Padrão",
+      "Type": "UpdateContactData",
+      "Transitions": {
+        "NextAction": "Mensagem de boas vindas",
+        "Errors": [
+          {
+            "NextAction": "Mensagem de boas vindas",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Seja bem vindo(a) ao Conecta Company!"
+      },
+      "Identifier": "Mensagem de boas vindas",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Nome do Cliente",
+        "Errors": [
+          {
+            "NextAction": "Nome do Cliente",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "nome": "$.Lex.Slots.nome"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Gravar nome",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Agradecimento - Nome",
+        "Errors": [
+          {
+            "NextAction": "Agradecimento - Nome",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "$.Attributes.nome, obrigada por informar o seu nome.\nComo posso te ajudar?"
+      },
+      "Identifier": "Agradecimento - Nome",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Menu principal",
+        "Errors": [
+          {
+            "NextAction": "Menu principal",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "7fdba5b4-432c-4388-aeb8-8f48b7132667",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "5130a6ae-93f0-4413-b97d-9e6e51cc256a"
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Para que possamos tornar o atendimento mais personalizado para você, poderia informar o seu nome?",
+        "LexV2Bot": {
+          "AliasArn": "__ARN_NOME__"
+        },
+        "LexTimeoutSeconds": {
+          "Text": "180"
+        }
+      },
+      "Identifier": "Nome do Cliente",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "Gravar nome Padrão",
+        "Conditions": [
+          {
+            "NextAction": "Gravar nome",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "NomeCliente"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Gravar nome Padrão",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "Gravar nome Padrão",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "Gravar nome Padrão",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "nome": "Cliente"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Gravar nome Padrão",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Agradecimento - Nome-copy-1",
+        "Errors": [
+          {
+            "NextAction": "Agradecimento - Nome-copy-1",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Como não recebemos seu nome, seguiremos com o atendimento como Cliente.\nComo posso te ajudar?"
+      },
+      "Identifier": "Agradecimento - Nome-copy-1",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Menu principal",
+        "Errors": [
+          {
+            "NextAction": "Menu principal",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não reconhecemos uma opção válida, vamos tentar novamente."
+      },
+      "Identifier": "Mensagem de encerramento - erro looping-copy-1",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Menu principal",
+        "Errors": [
+          {
+            "NextAction": "Menu principal",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não reconhecemos uma opção válida, vamos tentar novamente."
+      },
+      "Identifier": "Mensagem de encerramento - erro looping--copy-1",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Financeiro",
+        "Errors": [
+          {
+            "NextAction": "Financeiro",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "2"
+      },
+      "Identifier": "Loop Menu Principal",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "Mensagem de encerramento - erro looping",
+        "Conditions": [
+          {
+            "NextAction": "Mensagem de encerramento - erro looping-copy-1",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "Mensagem de encerramento - erro looping",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Mensagem de encerramento - erro looping",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não reconhecemos uma opção válida, tente novamente mais tarde.\nObrigada pelo contato."
+      },
+      "Identifier": "Mensagem de encerramento - erro looping-copy-3",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+        "Errors": [
+          {
+            "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Agradecemos pelo contato!"
+      },
+      "Identifier": "c78fa943-88d9-4f84-8c09-7d08b1d49b7c",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+        "Errors": [
+          {
+            "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não reconhecemos uma opção válida, tente novamente mais tarde.\nObrigada pelo contato."
+      },
+      "Identifier": "Mensagem de encerramento - erro looping",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+        "Errors": [
+          {
+            "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "$.Attributes.nome, não temos atendentes disponíveis no momento, tente novamente mais tarde."
+      },
+      "Identifier": "c9d56bd4-16a6-4be6-bd85-44437b675696",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+        "Errors": [
+          {
+            "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "__ARN_MATRICULA__"
+      },
+      "Identifier": "6badf2eb-5bdf-4c1f-abfc-5bfec2bff230",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "238106e7-2655-4913-9d9c-6bc1f7a724d3",
+        "Errors": [
+          {
+            "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Selecione uma das opções a seguir para que possamos melhor direcioná-lo(a).\nDigite:\n1 para Falar sobre a realização da matrícula\n2 para Falar sobre o andamento da matrícula\n3 para Solicitar o cancelamento da matrícula\n0 para Voltar ao menu anterior\nSair para finalizar o atendimento\n",
+        "LexV2Bot": {
+          "AliasArn": "__ARN_MENU__"
+        },
+        "LexTimeoutSeconds": {
+          "Text": "180"
+        }
+      },
+      "Identifier": "Matrícula",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+        "Conditions": [
+          {
+            "NextAction": "opção 01 - matrícula",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "opcao1"
+              ]
+            }
+          },
+          {
+            "NextAction": "opção 02 - matrícula",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "opcao2"
+              ]
+            }
+          },
+          {
+            "NextAction": "opção 03 - matrícula",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "opcao3"
+              ]
+            }
+          },
+          {
+            "NextAction": "c78fa943-88d9-4f84-8c09-7d08b1d49b7c",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "sair"
+              ]
+            }
+          },
+          {
+            "NextAction": "Menu principal",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "voltarmenu"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Loop Menu Principal-copy-2",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "Loop Menu Principal-copy-2",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Selecione uma das opções a seguir para que possamos melhor direcioná-lo(a).\nDigite:\n1 para Falar sobre boletos\n2 para Falar sobre negociação\n0 para Voltar ao menu anterior\nSair para finalizar o atendimento\n",
+        "LexV2Bot": {
+          "AliasArn": "__ARN_MENU__"
+        },
+        "LexTimeoutSeconds": {
+          "Text": "180"
+        }
+      },
+      "Identifier": "Financeiro",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+        "Conditions": [
+          {
+            "NextAction": "opção 01 - financeiro",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "opcao1"
+              ]
+            }
+          },
+          {
+            "NextAction": "opção 02 - financeiro",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "opcao2"
+              ]
+            }
+          },
+          {
+            "NextAction": "c78fa943-88d9-4f84-8c09-7d08b1d49b7c",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "sair"
+              ]
+            }
+          },
+          {
+            "NextAction": "Menu principal",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "voltarmenu"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Loop Menu Principal-copy-1",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "Loop Menu Principal-copy-1",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "2"
+      },
+      "Identifier": "Loop Menu Principal-copy-1",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "Mensagem de encerramento - erro looping-copy-2",
+        "Conditions": [
+          {
+            "NextAction": "Mensagem de encerramento - erro looping--copy-1",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "Mensagem de encerramento - erro looping-copy-2",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Mensagem de encerramento - erro looping-copy-2",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não reconhecemos uma opção válida, tente novamente mais tarde.\nObrigada pelo contato."
+      },
+      "Identifier": "Mensagem de encerramento - erro looping-copy-2",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+        "Errors": [
+          {
+            "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não reconhecemos uma opção válida, tente novamente mais tarde.\nObrigada pelo contato."
+      },
+      "Identifier": "Mensagem de encerramento - erro looping--copy-4",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+        "Errors": [
+          {
+            "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "assunto": "cursos e treinamentos disponíveis"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "opção 01 - cursos e treinamentos",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "2a3c211f-f2a9-4c97-b829-91d55b681269",
+        "Errors": [
+          {
+            "NextAction": "2a3c211f-f2a9-4c97-b829-91d55b681269",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "__ARN_CURSOS__"
+      },
+      "Identifier": "2a3c211f-f2a9-4c97-b829-91d55b681269",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "c8d0cf50-0e85-435d-baba-809daed3fd4d",
+        "Errors": [
+          {
+            "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "assunto": "Certificados e Conclusões dos cursos e treinamentos"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "opção 02 - cursos e treinamentos",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "2a3c211f-f2a9-4c97-b829-91d55b681269",
+        "Errors": [
+          {
+            "NextAction": "2a3c211f-f2a9-4c97-b829-91d55b681269",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "2"
+      },
+      "Identifier": "Loop Menu Principal-copy-2-copy-1",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "Mensagem de encerramento - erro looping--copy-4",
+        "Conditions": [
+          {
+            "NextAction": "Mensagem de encerramento - erro looping--copy-3",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "Mensagem de encerramento - erro looping--copy-4",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Mensagem de encerramento - erro looping--copy-4",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Selecione uma das opções a seguir para que possamos melhor direcioná-lo(a).\nDigite:\n1 para Conhecer os cursos e treinamentos disponíveis\n2 para Falar sobre os Certificados e Conclusões dos cursos e treinamentos\n0 para Voltar ao menu anterior\nSair para finalizar o atendimento\n",
+        "LexV2Bot": {
+          "AliasArn": "__ARN_MENU__"
+        },
+        "LexTimeoutSeconds": {
+          "Text": "180"
+        }
+      },
+      "Identifier": "Cursos e Treinamento",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+        "Conditions": [
+          {
+            "NextAction": "opção 01 - cursos e treinamentos",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "opcao1"
+              ]
+            }
+          },
+          {
+            "NextAction": "opção 02 - cursos e treinamentos",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "opcao2"
+              ]
+            }
+          },
+          {
+            "NextAction": "c78fa943-88d9-4f84-8c09-7d08b1d49b7c",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "sair"
+              ]
+            }
+          },
+          {
+            "NextAction": "Menu principal",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "voltarmenu"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Loop Menu Principal-copy-2-copy-1",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "Loop Menu Principal-copy-2-copy-1",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Não reconhecemos uma opção válida, vamos tentar novamente."
+      },
+      "Identifier": "Mensagem de encerramento - erro looping--copy-3",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Cursos e Treinamento",
+        "Errors": [
+          {
+            "NextAction": "Cursos e Treinamento",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "HoursOfOperationId": "__ARN_HORARIO__"
+      },
+      "Identifier": "5130a6ae-93f0-4413-b97d-9e6e51cc256a",
+      "Type": "CheckHoursOfOperation",
+      "Transitions": {
+        "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+        "Conditions": [
+          {
+            "NextAction": "e3a5c4f4-eb95-49c3-9511-7ef68aca1e3c",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "True"
+              ]
+            }
+          },
+          {
+            "NextAction": "Out of hours",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "False"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Nosso horário de atendimento é de segunda a sexta-feira, das 8h às 18h.\nEntre em contato novamente dentro desse horário. Ficaremos muito felizes em atender você!"
+      },
+      "Identifier": "Out of hours",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+        "Errors": [
+          {
+            "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Todos os nossos atendentes estão ocupados no momento, tente novamente mais tarde.\nAgradecemos pelo contato."
+      },
+      "Identifier": "ed098541-f56b-4d76-9db0-76335b68d3f8",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+        "Errors": [
+          {
+            "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "assunto": "outros assuntos"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "opção 06",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "0a331ad3-76a0-4c9e-a78b-2cf1f8351c37",
+        "Errors": [
+          {
+            "NextAction": "0a331ad3-76a0-4c9e-a78b-2cf1f8351c37",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "assunto": "Suporte técnico"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "opção 03",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "0a331ad3-76a0-4c9e-a78b-2cf1f8351c37",
+        "Errors": [
+          {
+            "NextAction": "0a331ad3-76a0-4c9e-a78b-2cf1f8351c37",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "Selecione uma das opções a seguir para que possamos melhor direcioná-lo(a).\nDigite:\n1 para Matrícula\n2 para Cursos e Treinamentos\n3 para Suporte técnico\n4 para Financeiro\n5 para Dúvidas sobre notas e frequência\n6 para Outros assuntos\nSair para finalizar o atendimento\n",
+        "LexV2Bot": {
+          "AliasArn": "__ARN_MENU__"
+        },
+        "LexTimeoutSeconds": {
+          "Text": "180"
+        }
+      },
+      "Identifier": "Menu principal",
+      "Type": "ConnectParticipantWithLexBot",
+      "Transitions": {
+        "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+        "Conditions": [
+          {
+            "NextAction": "Matrícula",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "opcao1"
+              ]
+            }
+          },
+          {
+            "NextAction": "Cursos e Treinamento",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "opcao2"
+              ]
+            }
+          },
+          {
+            "NextAction": "opção 03",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "opcao3"
+              ]
+            }
+          },
+          {
+            "NextAction": "Financeiro",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "opcao4"
+              ]
+            }
+          },
+          {
+            "NextAction": "opção 05",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "opcao5"
+              ]
+            }
+          },
+          {
+            "NextAction": "opção 06",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "opcao6"
+              ]
+            }
+          },
+          {
+            "NextAction": "c78fa943-88d9-4f84-8c09-7d08b1d49b7c",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "sair"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Loop Menu Principal",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "Loop Menu Principal",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "__ARN_SUPORTE__"
+      },
+      "Identifier": "0a331ad3-76a0-4c9e-a78b-2cf1f8351c37",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "33d8855e-0fdc-4640-a367-655d8523e462",
+        "Errors": [
+          {
+            "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "assunto": "Dúvidas sobre notas e frequência"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "opção 05",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "0a331ad3-76a0-4c9e-a78b-2cf1f8351c37",
+        "Errors": [
+          {
+            "NextAction": "0a331ad3-76a0-4c9e-a78b-2cf1f8351c37",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "assunto": "boletos"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "opção 01 - financeiro",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "35fb23ff-30e2-4278-9994-9879505bfeb8",
+        "Errors": [
+          {
+            "NextAction": "35fb23ff-30e2-4278-9994-9879505bfeb8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "assunto": "negociação"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "opção 02 - financeiro",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "35fb23ff-30e2-4278-9994-9879505bfeb8",
+        "Errors": [
+          {
+            "NextAction": "35fb23ff-30e2-4278-9994-9879505bfeb8",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "Estamos com problemas técnicos e já estamos trabalhando para resolver.\nPor favor, tente novamente mais tarde.\nAgradecemos pelo contato."
+      },
+      "Identifier": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+        "Errors": [
+          {
+            "NextAction": "4f9926ec-4a73-4f19-9e6f-d894a73b49c4",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "MetricType": "NumberOfAgentsAvailable",
+        "QueueId": "__ARN_MATRICULA__"
+      },
+      "Identifier": "238106e7-2655-4913-9d9c-6bc1f7a724d3",
+      "Type": "CheckMetricData",
+      "Transitions": {
+        "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+        "Conditions": [
+          {
+            "NextAction": "7ee312db-bc22-428b-a221-8837ab915ce2",
+            "Condition": {
+              "Operator": "NumberGreaterThan",
+              "Operands": [
+                "0"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "0a331ad3-76a0-4c9e-a78b-2cf1f8351c37",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "MetricType": "NumberOfAgentsAvailable",
+        "QueueId": "__ARN_CURSOS__"
+      },
+      "Identifier": "c8d0cf50-0e85-435d-baba-809daed3fd4d",
+      "Type": "CheckMetricData",
+      "Transitions": {
+        "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+        "Conditions": [
+          {
+            "NextAction": "7ee312db-bc22-428b-a221-8837ab915ce2",
+            "Condition": {
+              "Operator": "NumberGreaterThan",
+              "Operands": [
+                "0"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "0a331ad3-76a0-4c9e-a78b-2cf1f8351c37",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "fb0a773c-fca6-4f40-b01e-3964113b9c41",
+      "Type": "TransferContactToQueue",
+      "Transitions": {
+        "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+        "Errors": [
+          {
+            "NextAction": "c9d56bd4-16a6-4be6-bd85-44437b675696",
+            "ErrorType": "QueueAtCapacity"
+          },
+          {
+            "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "MetricType": "NumberOfAgentsStaffed",
+        "QueueId": "__ARN_CURSOS__"
+      },
+      "Identifier": "33d8855e-0fdc-4640-a367-655d8523e462",
+      "Type": "CheckMetricData",
+      "Transitions": {
+        "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+        "Conditions": [
+          {
+            "NextAction": "7ee312db-bc22-428b-a221-8837ab915ce2",
+            "Condition": {
+              "Operator": "NumberGreaterThan",
+              "Operands": [
+                "0"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "ed098541-f56b-4d76-9db0-76335b68d3f8",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "__ARN_FINANCEIRO__"
+      },
+      "Identifier": "35fb23ff-30e2-4278-9994-9879505bfeb8",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "7ee312db-bc22-428b-a221-8837ab915ce2",
+        "Errors": [
+          {
+            "NextAction": "c63fef54-1c80-43ba-ae9a-f9ed6f9f5c88",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "$.Attributes.nome, você será transferido(a) para falar sobre $.Attributes.assunto"
+      },
+      "Identifier": "7ee312db-bc22-428b-a221-8837ab915ce2",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "fb0a773c-fca6-4f40-b01e-3964113b9c41",
+        "Errors": [
+          {
+            "NextAction": "fb0a773c-fca6-4f40-b01e-3964113b9c41",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}
